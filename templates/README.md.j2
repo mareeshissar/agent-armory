@@ -1,0 +1,37 @@
+<!-- Generated from skills.yml. Edit that file, or templates/README.md.j2, not this one. -->
+# {{ site.title }}
+
+{{ site.tagline }} {{ total }} entries in {{ groups|length }} categories.
+
+**Jump to:** {% for g in groups %}[{{ g.name }}](#{{ g.id }}) ({{ g.entries|length }}){% if not loop.last %} · {% endif %}{% endfor %}
+
+
+{% for g in groups %}
+<a id="{{ g.id }}"></a>
+## {{ g.name }}
+
+| Name | What it does | Type | Stars | License | Updated |
+|---|---|---|---|---|---|
+{% for e in g.entries %}
+| **[{{ e.name|md }}]({{ e.url|replace("|", "%7C") }})**<br>{{ e.source|md }} | {{ e.summary|md }}{% if e.why %}<br>**My take:** {{ e.why|md }}{% endif %}{% if e.archived %}<br>No longer maintained.{% endif %} | {{ e.type|md }} | {{ e.stars|short }} | {{ (e.license or ("Not listed" if e.is_repo else ""))|md }} | {{ e.updated|month }} |
+{% endfor %}
+
+{% endfor %}
+## Adding to the list
+
+Open [`skills.yml`](skills.yml), paste a link on its own line, and commit:
+
+```yaml
+- https://github.com/owner/repo
+```
+
+This page rebuilds itself. Add a `category`, `summary` or `why` for more detail; the top of the file shows how. The title and categories are in [`settings.yml`](settings.yml), and the layout is in [`templates/README.md.j2`](templates/README.md.j2).
+
+To build on your own computer:
+
+```
+pip install -r requirements.txt
+python scripts/build.py
+```
+
+Each project belongs to its authors. Check its license, and read a skill before you install it.

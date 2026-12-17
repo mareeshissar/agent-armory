@@ -1,0 +1,15 @@
+# Title, tagline and categories. Run the build (or push) after changing it.
+title: Agent Armory
+tagline: A curated, self-updating catalog of skills and tools for AI coding agents.
+
+# Shown in this order. Add a line to create a category; empty ones are hidden.
+categories:
+  coding: Coding workflow
+  security: Review and security
+  efficiency: Token efficiency
+  design: Design
+  media: Video and media
+  writing: Writing
+  learning: Learning
+  tools: Agent tools and models
+  standards: Standards

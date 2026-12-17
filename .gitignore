@@ -1,0 +1,7 @@
+# Saved web pages stay on this computer
+/_archive/
+/*.html
+/*_files/
+
+.venv/
+__pycache__/

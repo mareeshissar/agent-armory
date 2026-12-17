@@ -1,0 +1,111 @@
+# The list. This is the only file you need to edit to add something.
+#
+# Quickest way: paste a URL on its own line.
+#   - https://github.com/owner/repo
+#
+# With more detail (everything except url is optional):
+#   - url: https://github.com/owner/repo
+#     category: design        # an id from settings.yml; leave out for "Unsorted"
+#     name: Nicer name        # default: the repo name
+#     summary: What it does   # default: the GitHub description
+#     why: My take on it      # your own words, shown as "My take"
+#     type: skill             # skill (default), tool, model, article...
+
+# Coding workflow
+- url: https://github.com/DietrichGebert/ponytail
+  category: coding
+  summary: Pushes your agent toward the simplest solution, and toward not writing code it doesn't need.
+
+- url: https://github.com/cursor/plugins/tree/main/pstack
+  category: coding
+  name: pstack
+  summary: A set of engineering skills for writing less but better code, from a Cursor engineer. Works in Cursor and Claude Code.
+
+- url: https://github.com/google/elephant-goldfish-model
+  category: coding
+  summary: One agent drafts a software spec with full context, then fresh reviewers with no context look for gaps.
+
+- url: https://github.com/mattpocock/skills
+  category: coding
+  name: Matt Pocock's skills
+  summary: Small, adaptable engineering skills, including ones that make the agent question you about a change before it starts.
+
+# Review and security
+- url: https://github.com/cloudflare/security-audit-skill
+  category: security
+  summary: Runs multi-phase security audits with independently verified, machine-readable findings.
+
+- url: https://heym.run/blog/ai-code-review
+  category: security
+  name: Adversarial Review
+  type: article
+  summary: Explains having a second agent argue with the first, with a prompt to try it yourself.
+
+# Token efficiency
+- url: https://github.com/JuliusBrussee/caveman
+  category: efficiency
+  summary: Cuts token use with shorter answers and smaller tool output, while keeping the originals recoverable.
+
+# Design
+- url: https://github.com/Nutlope/hallmark
+  category: design
+  summary: A design skill that steers agents away from generic, AI-looking pages. Comes with fifty themes.
+
+- url: https://github.com/zarazhangrui/frontend-slides
+  category: design
+  summary: Creates web-based slide decks using a coding agent's frontend skills.
+
+- url: https://github.com/zarazhangrui/beautiful-html-templates
+  category: design
+  type: templates
+  summary: A library of HTML slide templates that coding agents can choose from and fill in.
+
+- url: https://www.slopmanifesto.com/
+  category: design
+  name: No AI Slop Manifesto
+  type: article
+  summary: A manifesto against AI slop, from the speakers and attendees of AIE Code Summit 2026.
+
+# Video and media
+- url: https://github.com/heygen-com/hyperframes
+  category: media
+  summary: Lets coding agents create, edit and remake videos by writing HTML and rendering it to MP4.
+
+# Writing
+- url: https://github.com/sergebulaev/linkedin-skills
+  category: writing
+  summary: Twelve skills for writing LinkedIn posts and comments, analyzing your feed and planning a publishing schedule.
+
+# Learning
+- url: https://github.com/janestreet/agent_skills/tree/master/socratic-tutor
+  category: learning
+  name: socratic-tutor
+  summary: Turns an LLM into a strict tutor that teaches by asking one question at a time.
+
+- url: https://github.com/zarazhangrui/codebase-to-course
+  category: learning
+  summary: Turns any codebase into an interactive, single-page course for non-technical people.
+
+# Agent tools and models
+- url: https://github.com/vercel-labs/agent-browser
+  category: tools
+  type: tool
+  summary: A command-line tool that lets AI agents control a browser.
+
+- url: https://github.com/cactus-compute/cactus
+  category: tools
+  type: tool
+  summary: Agentic, voice and vision AI in under 50 MB, for phones and other consumer devices.
+
+- url: https://manina.ai/docs/model-hd
+  category: tools
+  name: Manina-4B-HD
+  type: model
+  summary: An open-weights model that locates interface elements in high-resolution mobile, desktop and web screenshots.
+
+# Standards
+- url: https://cloud.google.com/blog/products/data-analytics/introducing-okf-v0-3
+  category: standards
+  name: Open Knowledge Format v0.3
+  type: article
+  summary: Google Cloud introduces a version of OKF built for interoperability, with new support for agent skills.
