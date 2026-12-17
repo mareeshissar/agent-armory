@@ -77,3 +77,22 @@ A curated, self-updating catalog of skills and tools for AI coding agents. 19 en
 | Name | What it does | Type | Stars | License | Updated |
 |---|---|---|---|---|---|
 | **[Open Knowledge Format v0.3](https://cloud.google.com/blog/products/data-analytics/introducing-okf-v0-3)**<br>cloud.google.com | Google Cloud introduces a version of OKF built for interoperability, with new support for agent skills. | article |  |  |  |
+
+## Adding to the list
+
+Open [`skills.yml`](skills.yml), paste a link on its own line, and commit:
+
+```yaml
+- https://github.com/owner/repo
+```
+
+This page rebuilds itself. Add a `category`, `summary` or `why` for more detail; the top of the file shows how. The title and categories are in [`settings.yml`](settings.yml), and the layout is in [`templates/README.md.j2`](templates/README.md.j2).
+
+To build on your own computer:
+
+```
+pip install -r requirements.txt
+python scripts/build.py
+```
+
+Each project belongs to its authors. Check its license, and read a skill before you install it.
