@@ -1,21 +1,21 @@
 {
   "DietrichGebert/ponytail": {
     "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
-    "stars": 214861,
+    "stars": 214873,
     "license": "MIT",
     "updated": "2026-12-14",
     "archived": false
   },
   "JuliusBrussee/caveman": {
     "description": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter answers, smaller tool output, every original recoverable.",
-    "stars": 127121,
+    "stars": 127125,
     "license": "Apache-2.0",
     "updated": "2026-12-16",
     "archived": false
   },
   "Nutlope/hallmark": {
     "description": "Anti-AI-slop design skill for Claude Code, Cursor, and Codex.",
-    "stars": 70880,
+    "stars": 70881,
     "license": "MIT",
     "updated": "2026-11-11",
     "archived": false
@@ -29,42 +29,42 @@
   },
   "cloudflare/security-audit-skill": {
     "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
-    "stars": 88351,
+    "stars": 88353,
     "license": "MIT",
     "updated": "2026-12-16",
     "archived": false
   },
   "cursor/plugins": {
     "description": "Cursor plugin specification and official plugins",
-    "stars": 25717,
+    "stars": 25725,
     "license": null,
     "updated": "2026-12-16",
     "archived": false
   },
   "google/elephant-goldfish-model": {
     "description": "Open-source plugin for designing and reviewing software with agents",
-    "stars": 27415,
+    "stars": 27417,
     "license": "Apache-2.0",
     "updated": "2026-12-16",
     "archived": false
   },
   "heygen-com/hyperframes": {
     "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
-    "stars": 108880,
+    "stars": 108905,
     "license": "Apache-2.0",
     "updated": "2026-12-17",
     "archived": false
   },
   "janestreet/agent_skills": {
     "description": "Agent skills",
-    "stars": 19696,
+    "stars": 19718,
     "license": "MIT",
     "updated": "2026-11-30",
     "archived": false
   },
   "mattpocock/skills": {
     "description": "Skills for Real Engineers. Straight from my .agents directory.",
-    "stars": 349873,
+    "stars": 349889,
     "license": "MIT",
     "updated": "2026-12-16",
     "archived": false
@@ -78,14 +78,14 @@
   },
   "vercel-labs/agent-browser": {
     "description": "Browser automation CLI for AI agents",
-    "stars": 56419,
+    "stars": 56420,
     "license": "Apache-2.0",
     "updated": "2026-12-16",
     "archived": false
   },
   "zarazhangrui/beautiful-html-templates": {
     "description": "A library of HTML slide templates designed so any coding agent can pick the right one and produce a beautiful deck on the user's behalf, automatically.",
-    "stars": 5207,
+    "stars": 5208,
     "license": "MIT",
     "updated": "2026-06-09",
     "archived": false
@@ -99,7 +99,7 @@
   },
   "zarazhangrui/frontend-slides": {
     "description": "Create beautiful slides on the web using a coding agent's frontend skills",
-    "stars": 34634,
+    "stars": 34636,
     "license": "MIT",
     "updated": "2026-06-23",
     "archived": false
