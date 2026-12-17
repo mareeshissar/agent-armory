@@ -137,16 +137,33 @@ def month(value):
     return datetime.datetime.strptime(value, "%Y-%m-%d").strftime("%b %Y") if value else ""
 
 
-def markdown(value):
-    """Keep fetched text from breaking table cells or injecting markup."""
-    text = html.escape(" ".join(str(value).split()), quote=False)
-    return re.sub(r"([\\|\[\]*_`])", r"\\\1", text)
+def clean(value):
+    """Make fetched text safe to place inside HTML."""
+    return html.escape(" ".join(str(value).split()))
+
+
+def details(entry):
+    """The small text beside each name: source, stars, license, last update."""
+    parts = [entry["source"].split("/")[0]]
+    if entry["type"] != "skill":
+        parts.insert(0, entry["type"].capitalize())
+    if entry["stars"] is not None:
+        parts.append("\u2605 " + short_number(entry["stars"]))
+    if entry["is_repo"]:
+        parts.append(entry["license"] or "License not listed")
+    if entry["updated"]:
+        parts.append("Updated " + month(entry["updated"]))
+    if entry["archived"]:
+        parts.append("No longer maintained")
+    return [clean(part) for part in parts]
 
 
 def main():
     site = yaml.safe_load((ROOT / "settings.yml").read_text(encoding="utf-8"))
     entries = load_entries(site["categories"])
     add_metadata(entries)
+    for entry in entries:
+        entry["details"] = details(entry)
     names = {**site["categories"], "unsorted": "Unsorted"}
     groups = []
     for key, name in names.items():
@@ -158,7 +175,7 @@ def main():
         loader=FileSystemLoader(str(ROOT / "templates")),
         undefined=StrictUndefined, trim_blocks=True, lstrip_blocks=True, keep_trailing_newline=True,
     )
-    env.filters.update(short=short_number, month=month, md=markdown)
+    env.filters["text"] = clean
     context = {"site": site, "groups": groups, "total": len(entries)}
     (ROOT / "README.md").write_text(env.get_template("README.md.j2").render(context), encoding="utf-8")
     print(f"Built {len(entries)} entries in {len(groups)} categories.")

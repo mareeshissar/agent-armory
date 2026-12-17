@@ -1,7 +1,7 @@
 {
   "DietrichGebert/ponytail": {
     "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
-    "stars": 214856,
+    "stars": 214861,
     "license": "MIT",
     "updated": "2026-12-14",
     "archived": false
@@ -15,28 +15,28 @@
   },
   "Nutlope/hallmark": {
     "description": "Anti-AI-slop design skill for Claude Code, Cursor, and Codex.",
-    "stars": 70877,
+    "stars": 70880,
     "license": "MIT",
     "updated": "2026-11-11",
     "archived": false
   },
   "cactus-compute/cactus": {
     "description": "Sub-50mb agentic, voice and vision intelligence for consumer devices.",
-    "stars": 15500,
+    "stars": 15501,
     "license": "Apache-2.0",
     "updated": "2026-11-29",
     "archived": false
   },
   "cloudflare/security-audit-skill": {
     "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
-    "stars": 88350,
+    "stars": 88351,
     "license": "MIT",
     "updated": "2026-12-16",
     "archived": false
   },
   "cursor/plugins": {
     "description": "Cursor plugin specification and official plugins",
-    "stars": 25714,
+    "stars": 25717,
     "license": null,
     "updated": "2026-12-16",
     "archived": false
@@ -50,21 +50,21 @@
   },
   "heygen-com/hyperframes": {
     "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
-    "stars": 108863,
+    "stars": 108880,
     "license": "Apache-2.0",
     "updated": "2026-12-17",
     "archived": false
   },
   "janestreet/agent_skills": {
     "description": "Agent skills",
-    "stars": 19684,
+    "stars": 19696,
     "license": "MIT",
     "updated": "2026-11-30",
     "archived": false
   },
   "mattpocock/skills": {
     "description": "Skills for Real Engineers. Straight from my .agents directory.",
-    "stars": 349864,
+    "stars": 349873,
     "license": "MIT",
     "updated": "2026-12-16",
     "archived": false
@@ -99,7 +99,7 @@
   },
   "zarazhangrui/frontend-slides": {
     "description": "Create beautiful slides on the web using a coding agent's frontend skills",
-    "stars": 34633,
+    "stars": 34634,
     "license": "MIT",
     "updated": "2026-06-23",
     "archived": false

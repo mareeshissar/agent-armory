@@ -1,37 +1,58 @@
 <!-- Generated from skills.yml. Edit that file, or templates/README.md.j2, not this one. -->
-# {{ site.title }}
+<p align="center">
+<picture>
+<source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
+<img src="assets/banner-light.svg" alt="{{ site.title }}" width="460">
+</picture>
+</p>
 
-{{ site.tagline }} {{ total }} entries in {{ groups|length }} categories.
+<p align="center">{{ site.tagline }}</p>
 
-**Jump to:** {% for g in groups %}[{{ g.name }}](#{{ g.id }}) ({{ g.entries|length }}){% if not loop.last %} · {% endif %}{% endfor %}
+<p align="center">
+{% for g in groups %}
+<a href="#{{ g.id }}">{{ g.name|replace(" ", "&nbsp;") }}</a>{% if not loop.last %} &nbsp;·&nbsp;{% endif %}
 
+{% endfor %}
+</p>
 
 {% for g in groups %}
 <a id="{{ g.id }}"></a>
+
 ## {{ g.name }}
 
-| Name | What it does | Type | Stars | License | Updated |
-|---|---|---|---|---|---|
 {% for e in g.entries %}
-| **[{{ e.name|md }}]({{ e.url|replace("|", "%7C") }})**<br>{{ e.source|md }} | {{ e.summary|md }}{% if e.why %}<br>**My take:** {{ e.why|md }}{% endif %}{% if e.archived %}<br>No longer maintained.{% endif %} | {{ e.type|md }} | {{ e.stars|short }} | {{ (e.license or ("Not listed" if e.is_repo else ""))|md }} | {{ e.updated|month }} |
-{% endfor %}
+<p>
+<a href="{{ e.url|text }}"><b>{{ e.name|text }}</b></a> &nbsp; <sub>{{ e.details|join(" &nbsp;·&nbsp; ") }}</sub><br>
+{{ e.summary|text }}
+{% if e.why %}
+<br><i>My take: {{ e.why|text }}</i>
+{% endif %}
+</p>
 
+{% endfor %}
 {% endfor %}
 ## Adding to the list
 
-Open [`skills.yml`](skills.yml), paste a link on its own line, and commit:
+Paste a link on its own line in [`skills.yml`](skills.yml) and commit. This page rebuilds itself.
 
 ```yaml
 - https://github.com/owner/repo
 ```
 
-This page rebuilds itself. Add a `category`, `summary` or `why` for more detail; the top of the file shows how. The title and categories are in [`settings.yml`](settings.yml), and the layout is in [`templates/README.md.j2`](templates/README.md.j2).
+<details>
+<summary>More options and building locally</summary>
 
-To build on your own computer:
+<br>
+
+Add a `category`, `summary` or `why` to any entry; the top of [`skills.yml`](skills.yml) shows how. The title and categories are in [`settings.yml`](settings.yml), and the layout is in [`templates/README.md.j2`](templates/README.md.j2).
 
 ```
 pip install -r requirements.txt
 python scripts/build.py
 ```
 
-Each project belongs to its authors. Check its license, and read a skill before you install it.
+</details>
+
+<br>
+
+<sub>{{ total }} entries. Stars, licenses and dates refresh weekly. Each project belongs to its authors, so check its license, and read a skill before you install it.</sub>
