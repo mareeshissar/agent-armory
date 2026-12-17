@@ -3,13 +3,14 @@ title: Agent Armory
 tagline: A curated, self-updating catalog of skills and tools for AI coding agents.
 
 # Shown in this order. Add a line to create a category; empty ones are hidden.
+# The emoji appears at the end of the heading and is optional.
 categories:
-  coding: Coding workflow
-  security: Review and security
-  efficiency: Token efficiency
-  design: Design
-  media: Video and media
-  writing: Writing
-  learning: Learning
-  tools: Agent tools and models
-  standards: Standards
+  coding: {name: Coding workflow, emoji: 💻}
+  security: {name: Review and security, emoji: 🔒}
+  efficiency: {name: Token efficiency, emoji: ⚡}
+  design: {name: Design, emoji: 🎨}
+  media: {name: Video and media, emoji: 🎬}
+  writing: {name: Writing, emoji: 📝}
+  learning: {name: Learning, emoji: 🎓}
+  tools: {name: Agent tools and models, emoji: 🤖}
+  standards: {name: Standards, emoji: 📐}

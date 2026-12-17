@@ -164,12 +164,13 @@ def main():
     add_metadata(entries)
     for entry in entries:
         entry["details"] = details(entry)
-    names = {**site["categories"], "unsorted": "Unsorted"}
+    categories = {**site["categories"], "unsorted": "Unsorted"}
     groups = []
-    for key, name in names.items():
+    for key, value in categories.items():
+        category = value if isinstance(value, dict) else {"name": value}
         items = [e for e in entries if (e.get("category") or "unsorted") == key]
         if items:
-            groups.append({"id": key, "name": name, "entries": items})
+            groups.append({"id": key, "name": category["name"], "emoji": category.get("emoji", ""), "entries": items})
 
     env = Environment(
         loader=FileSystemLoader(str(ROOT / "templates")),

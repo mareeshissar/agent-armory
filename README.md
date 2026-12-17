@@ -22,7 +22,7 @@
 
 <a id="coding"></a>
 
-## Coding workflow
+## Coding workflow 💻
 
 <p>
 <a href="https://github.com/DietrichGebert/ponytail"><b>ponytail</b></a> &nbsp; <sub>DietrichGebert &nbsp;·&nbsp; ★ 214.9k &nbsp;·&nbsp; MIT &nbsp;·&nbsp; Updated Dec 2026</sub><br>
@@ -46,7 +46,7 @@ Small, adaptable engineering skills, including ones that make the agent question
 
 <a id="security"></a>
 
-## Review and security
+## Review and security 🔒
 
 <p>
 <a href="https://github.com/cloudflare/security-audit-skill"><b>security-audit-skill</b></a> &nbsp; <sub>cloudflare &nbsp;·&nbsp; ★ 88.4k &nbsp;·&nbsp; MIT &nbsp;·&nbsp; Updated Dec 2026</sub><br>
@@ -60,7 +60,7 @@ Explains having a second agent argue with the first, with a prompt to try it you
 
 <a id="efficiency"></a>
 
-## Token efficiency
+## Token efficiency ⚡
 
 <p>
 <a href="https://github.com/JuliusBrussee/caveman"><b>caveman</b></a> &nbsp; <sub>JuliusBrussee &nbsp;·&nbsp; ★ 127.1k &nbsp;·&nbsp; Apache-2.0 &nbsp;·&nbsp; Updated Dec 2026</sub><br>
@@ -69,7 +69,7 @@ Cuts token use with shorter answers and smaller tool output, while keeping the o
 
 <a id="design"></a>
 
-## Design
+## Design 🎨
 
 <p>
 <a href="https://github.com/Nutlope/hallmark"><b>hallmark</b></a> &nbsp; <sub>Nutlope &nbsp;·&nbsp; ★ 70.9k &nbsp;·&nbsp; MIT &nbsp;·&nbsp; Updated Nov 2026</sub><br>
@@ -93,7 +93,7 @@ A manifesto against AI slop, from the speakers and attendees of AIE Code Summit 
 
 <a id="media"></a>
 
-## Video and media
+## Video and media 🎬
 
 <p>
 <a href="https://github.com/heygen-com/hyperframes"><b>hyperframes</b></a> &nbsp; <sub>heygen-com &nbsp;·&nbsp; ★ 108.9k &nbsp;·&nbsp; Apache-2.0 &nbsp;·&nbsp; Updated Dec 2026</sub><br>
@@ -102,7 +102,7 @@ Lets coding agents create, edit and remake videos by writing HTML and rendering 
 
 <a id="writing"></a>
 
-## Writing
+## Writing 📝
 
 <p>
 <a href="https://github.com/sergebulaev/linkedin-skills"><b>linkedin-skills</b></a> &nbsp; <sub>sergebulaev &nbsp;·&nbsp; ★ 6.6k &nbsp;·&nbsp; MIT &nbsp;·&nbsp; Updated Dec 2026</sub><br>
@@ -111,7 +111,7 @@ Twelve skills for writing LinkedIn posts and comments, analyzing your feed and p
 
 <a id="learning"></a>
 
-## Learning
+## Learning 🎓
 
 <p>
 <a href="https://github.com/janestreet/agent_skills/tree/master/socratic-tutor"><b>socratic-tutor</b></a> &nbsp; <sub>janestreet &nbsp;·&nbsp; ★ 19.7k &nbsp;·&nbsp; MIT &nbsp;·&nbsp; Updated Nov 2026</sub><br>
@@ -125,7 +125,7 @@ Turns any codebase into an interactive, single-page course for non-technical peo
 
 <a id="tools"></a>
 
-## Agent tools and models
+## Agent tools and models 🤖
 
 <p>
 <a href="https://github.com/vercel-labs/agent-browser"><b>agent-browser</b></a> &nbsp; <sub>Tool &nbsp;·&nbsp; vercel-labs &nbsp;·&nbsp; ★ 56.4k &nbsp;·&nbsp; Apache-2.0 &nbsp;·&nbsp; Updated Dec 2026</sub><br>
@@ -144,35 +144,10 @@ An open-weights model that locates interface elements in high-resolution mobile,
 
 <a id="standards"></a>
 
-## Standards
+## Standards 📐
 
 <p>
 <a href="https://cloud.google.com/blog/products/data-analytics/introducing-okf-v0-3"><b>Open Knowledge Format v0.3</b></a> &nbsp; <sub>Article &nbsp;·&nbsp; cloud.google.com</sub><br>
 Google Cloud introduces a version of OKF built for interoperability, with new support for agent skills.
 </p>
 
-## Adding to the list
-
-Paste a link on its own line in [`skills.yml`](skills.yml) and commit. This page rebuilds itself.
-
-```yaml
-- https://github.com/owner/repo
-```
-
-<details>
-<summary>More options and building locally</summary>
-
-<br>
-
-Add a `category`, `summary` or `why` to any entry; the top of [`skills.yml`](skills.yml) shows how. The title and categories are in [`settings.yml`](settings.yml), and the layout is in [`templates/README.md.j2`](templates/README.md.j2).
-
-```
-pip install -r requirements.txt
-python scripts/build.py
-```
-
-</details>
-
-<br>
-
-<sub>19 entries. Stars, licenses and dates refresh weekly. Each project belongs to its authors, so check its license, and read a skill before you install it.</sub>

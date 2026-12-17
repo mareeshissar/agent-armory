@@ -18,7 +18,8 @@
 {% for g in groups %}
 <a id="{{ g.id }}"></a>
 
-## {{ g.name }}
+## {{ g.name }}{% if g.emoji %} {{ g.emoji }}{% endif %}
+
 
 {% for e in g.entries %}
 <p>
@@ -31,28 +32,3 @@
 
 {% endfor %}
 {% endfor %}
-## Adding to the list
-
-Paste a link on its own line in [`skills.yml`](skills.yml) and commit. This page rebuilds itself.
-
-```yaml
-- https://github.com/owner/repo
-```
-
-<details>
-<summary>More options and building locally</summary>
-
-<br>
-
-Add a `category`, `summary` or `why` to any entry; the top of [`skills.yml`](skills.yml) shows how. The title and categories are in [`settings.yml`](settings.yml), and the layout is in [`templates/README.md.j2`](templates/README.md.j2).
-
-```
-pip install -r requirements.txt
-python scripts/build.py
-```
-
-</details>
-
-<br>
-
-<sub>{{ total }} entries. Stars, licenses and dates refresh weekly. Each project belongs to its authors, so check its license, and read a skill before you install it.</sub>
