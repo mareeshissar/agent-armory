@@ -10,10 +10,10 @@ A curated, self-updating catalog of skills and tools for AI coding agents. 19 en
 
 | Name | What it does | Type | Stars | License | Updated |
 |---|---|---|---|---|---|
-| **[ponytail](https://github.com/DietrichGebert/ponytail)**<br>DietrichGebert/ponytail | Pushes your agent toward the simplest solution, and toward not writing code it doesn't need. | skill | 214.8k | MIT | Dec 2026 |
+| **[ponytail](https://github.com/DietrichGebert/ponytail)**<br>DietrichGebert/ponytail | Pushes your agent toward the simplest solution, and toward not writing code it doesn't need. | skill | 214.9k | MIT | Dec 2026 |
 | **[pstack](https://github.com/cursor/plugins/tree/main/pstack)**<br>cursor/plugins | A set of engineering skills for writing less but better code, from a Cursor engineer. Works in Cursor and Claude Code. | skill | 25.7k | Not listed | Dec 2026 |
 | **[elephant-goldfish-model](https://github.com/google/elephant-goldfish-model)**<br>google/elephant-goldfish-model | One agent drafts a software spec with full context, then fresh reviewers with no context look for gaps. | skill | 27.4k | Apache-2.0 | Dec 2026 |
-| **[Matt Pocock's skills](https://github.com/mattpocock/skills)**<br>mattpocock/skills | Small, adaptable engineering skills, including ones that make the agent question you about a change before it starts. | skill | 349.8k | MIT | Dec 2026 |
+| **[Matt Pocock's skills](https://github.com/mattpocock/skills)**<br>mattpocock/skills | Small, adaptable engineering skills, including ones that make the agent question you about a change before it starts. | skill | 349.9k | MIT | Dec 2026 |
 
 <a id="security"></a>
 ## Review and security
@@ -45,7 +45,7 @@ A curated, self-updating catalog of skills and tools for AI coding agents. 19 en
 
 | Name | What it does | Type | Stars | License | Updated |
 |---|---|---|---|---|---|
-| **[hyperframes](https://github.com/heygen-com/hyperframes)**<br>heygen-com/hyperframes | Lets coding agents create, edit and remake videos by writing HTML and rendering it to MP4. | skill | 108.8k | Apache-2.0 | Dec 2026 |
+| **[hyperframes](https://github.com/heygen-com/hyperframes)**<br>heygen-com/hyperframes | Lets coding agents create, edit and remake videos by writing HTML and rendering it to MP4. | skill | 108.9k | Apache-2.0 | Dec 2026 |
 
 <a id="writing"></a>
 ## Writing
@@ -59,7 +59,7 @@ A curated, self-updating catalog of skills and tools for AI coding agents. 19 en
 
 | Name | What it does | Type | Stars | License | Updated |
 |---|---|---|---|---|---|
-| **[socratic-tutor](https://github.com/janestreet/agent_skills/tree/master/socratic-tutor)**<br>janestreet/agent\_skills | Turns an LLM into a strict tutor that teaches by asking one question at a time. | skill | 19.6k | MIT | Nov 2026 |
+| **[socratic-tutor](https://github.com/janestreet/agent_skills/tree/master/socratic-tutor)**<br>janestreet/agent\_skills | Turns an LLM into a strict tutor that teaches by asking one question at a time. | skill | 19.7k | MIT | Nov 2026 |
 | **[codebase-to-course](https://github.com/zarazhangrui/codebase-to-course)**<br>zarazhangrui/codebase-to-course | Turns any codebase into an interactive, single-page course for non-technical people. | skill | 5.9k | Not listed | Mar 2026 |
 
 <a id="tools"></a>

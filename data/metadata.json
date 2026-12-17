@@ -1,21 +1,21 @@
 {
   "DietrichGebert/ponytail": {
     "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
-    "stars": 214845,
+    "stars": 214856,
     "license": "MIT",
     "updated": "2026-12-14",
     "archived": false
   },
   "JuliusBrussee/caveman": {
     "description": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter answers, smaller tool output, every original recoverable.",
-    "stars": 127111,
+    "stars": 127121,
     "license": "Apache-2.0",
     "updated": "2026-12-16",
     "archived": false
   },
   "Nutlope/hallmark": {
     "description": "Anti-AI-slop design skill for Claude Code, Cursor, and Codex.",
-    "stars": 70875,
+    "stars": 70877,
     "license": "MIT",
     "updated": "2026-11-11",
     "archived": false
@@ -29,42 +29,42 @@
   },
   "cloudflare/security-audit-skill": {
     "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
-    "stars": 88338,
+    "stars": 88350,
     "license": "MIT",
     "updated": "2026-12-16",
     "archived": false
   },
   "cursor/plugins": {
     "description": "Cursor plugin specification and official plugins",
-    "stars": 25703,
+    "stars": 25714,
     "license": null,
     "updated": "2026-12-16",
     "archived": false
   },
   "google/elephant-goldfish-model": {
     "description": "Open-source plugin for designing and reviewing software with agents",
-    "stars": 27409,
+    "stars": 27415,
     "license": "Apache-2.0",
     "updated": "2026-12-16",
     "archived": false
   },
   "heygen-com/hyperframes": {
     "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
-    "stars": 108821,
+    "stars": 108861,
     "license": "Apache-2.0",
     "updated": "2026-12-17",
     "archived": false
   },
   "janestreet/agent_skills": {
     "description": "Agent skills",
-    "stars": 19631,
+    "stars": 19681,
     "license": "MIT",
     "updated": "2026-11-30",
     "archived": false
   },
   "mattpocock/skills": {
     "description": "Skills for Real Engineers. Straight from my .agents directory.",
-    "stars": 349828,
+    "stars": 349864,
     "license": "MIT",
     "updated": "2026-12-16",
     "archived": false
@@ -78,7 +78,7 @@
   },
   "vercel-labs/agent-browser": {
     "description": "Browser automation CLI for AI agents",
-    "stars": 56417,
+    "stars": 56419,
     "license": "Apache-2.0",
     "updated": "2026-12-16",
     "archived": false
