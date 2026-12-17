@@ -150,3 +150,29 @@ An open-weights model that locates interface elements in high-resolution mobile,
 <a href="https://cloud.google.com/blog/products/data-analytics/introducing-okf-v0-3"><b>Open Knowledge Format v0.3</b></a> &nbsp; <sub>Article &nbsp;·&nbsp; cloud.google.com</sub><br>
 Google Cloud introduces a version of OKF built for interoperability, with new support for agent skills.
 </p>
+
+## Adding to the list
+
+Paste a link on its own line in [`skills.yml`](skills.yml) and commit. This page rebuilds itself.
+
+```yaml
+- https://github.com/owner/repo
+```
+
+<details>
+<summary>More options and building locally</summary>
+
+<br>
+
+Add a `category`, `summary` or `why` to any entry; the top of [`skills.yml`](skills.yml) shows how. The title and categories are in [`settings.yml`](settings.yml), and the layout is in [`templates/README.md.j2`](templates/README.md.j2).
+
+```
+pip install -r requirements.txt
+python scripts/build.py
+```
+
+</details>
+
+<br>
+
+<sub>19 entries. Stars, licenses and dates refresh weekly. Each project belongs to its authors, so check its license, and read a skill before you install it.</sub>
