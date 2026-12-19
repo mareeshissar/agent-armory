@@ -1,9 +1,6 @@
 <!-- Generated from skills.yml. Edit that file, or templates/README.md.j2, not this one. -->
 <p align="center">
-<picture>
-<source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-<img src="assets/banner-light.svg" alt="{{ site.title }}" width="460">
-</picture>
+<img src="assets/banner.svg" alt="{{ site.title }}" width="880">
 </p>
 
 <p align="center">{{ site.tagline }}</p>
@@ -16,6 +13,10 @@
 </p>
 
 {% for g in groups %}
+{% if not loop.first %}
+<p align="center"><img src="assets/divider.svg" alt="" width="880"></p>
+
+{% endif %}
 <a id="{{ g.id }}"></a>
 
 ## {{ g.name }}{% if g.emoji %} {{ g.emoji }}{% endif %}

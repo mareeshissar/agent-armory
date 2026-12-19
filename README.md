@@ -1,9 +1,6 @@
 <!-- Generated from skills.yml. Edit that file, or templates/README.md.j2, not this one. -->
 <p align="center">
-<picture>
-<source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-<img src="assets/banner-light.svg" alt="Agent Armory" width="460">
-</picture>
+<img src="assets/banner.svg" alt="Agent Armory" width="880">
 </p>
 
 <p align="center">A curated, self-updating catalog of skills and tools for AI coding agents.</p>
@@ -25,31 +22,33 @@
 ## Coding workflow 💻
 
 <p>
-<a href="https://github.com/DietrichGebert/ponytail"><b>ponytail</b></a> &nbsp; <sub>DietrichGebert &nbsp;·&nbsp; ★ 214.9k &nbsp;·&nbsp; MIT &nbsp;·&nbsp; Updated Dec 2026</sub><br>
+<a href="https://github.com/DietrichGebert/ponytail"><b>ponytail</b></a> &nbsp; <sub>DietrichGebert &nbsp;·&nbsp; ★ 216.0k &nbsp;·&nbsp; MIT &nbsp;·&nbsp; Updated Dec 2026</sub><br>
 Pushes your agent toward the simplest solution, and toward not writing code it doesn&#x27;t need.
 </p>
 
 <p>
-<a href="https://github.com/cursor/plugins/tree/main/pstack"><b>pstack</b></a> &nbsp; <sub>cursor &nbsp;·&nbsp; ★ 25.7k &nbsp;·&nbsp; License not listed &nbsp;·&nbsp; Updated Dec 2026</sub><br>
+<a href="https://github.com/cursor/plugins/tree/main/pstack"><b>pstack</b></a> &nbsp; <sub>cursor &nbsp;·&nbsp; ★ 26.2k &nbsp;·&nbsp; License not listed &nbsp;·&nbsp; Updated Dec 2026</sub><br>
 A set of engineering skills for writing less but better code, from a Cursor engineer. Works in Cursor and Claude Code.
 </p>
 
 <p>
-<a href="https://github.com/google/elephant-goldfish-model"><b>elephant-goldfish-model</b></a> &nbsp; <sub>google &nbsp;·&nbsp; ★ 27.4k &nbsp;·&nbsp; Apache-2.0 &nbsp;·&nbsp; Updated Dec 2026</sub><br>
+<a href="https://github.com/google/elephant-goldfish-model"><b>elephant-goldfish-model</b></a> &nbsp; <sub>google &nbsp;·&nbsp; ★ 27.6k &nbsp;·&nbsp; Apache-2.0 &nbsp;·&nbsp; Updated Dec 2026</sub><br>
 One agent drafts a software spec with full context, then fresh reviewers with no context look for gaps.
 </p>
 
 <p>
-<a href="https://github.com/mattpocock/skills"><b>Matt Pocock&#x27;s skills</b></a> &nbsp; <sub>mattpocock &nbsp;·&nbsp; ★ 349.9k &nbsp;·&nbsp; MIT &nbsp;·&nbsp; Updated Dec 2026</sub><br>
+<a href="https://github.com/mattpocock/skills"><b>Matt Pocock&#x27;s skills</b></a> &nbsp; <sub>mattpocock &nbsp;·&nbsp; ★ 352.0k &nbsp;·&nbsp; MIT &nbsp;·&nbsp; Updated Dec 2026</sub><br>
 Small, adaptable engineering skills, including ones that make the agent question you about a change before it starts.
 </p>
+
+<p align="center"><img src="assets/divider.svg" alt="" width="880"></p>
 
 <a id="security"></a>
 
 ## Review and security 🔒
 
 <p>
-<a href="https://github.com/cloudflare/security-audit-skill"><b>security-audit-skill</b></a> &nbsp; <sub>cloudflare &nbsp;·&nbsp; ★ 88.4k &nbsp;·&nbsp; MIT &nbsp;·&nbsp; Updated Dec 2026</sub><br>
+<a href="https://github.com/cloudflare/security-audit-skill"><b>security-audit-skill</b></a> &nbsp; <sub>cloudflare &nbsp;·&nbsp; ★ 88.8k &nbsp;·&nbsp; MIT &nbsp;·&nbsp; Updated Dec 2026</sub><br>
 Runs multi-phase security audits with independently verified, machine-readable findings.
 </p>
 
@@ -58,26 +57,30 @@ Runs multi-phase security audits with independently verified, machine-readable f
 Explains having a second agent argue with the first, with a prompt to try it yourself.
 </p>
 
+<p align="center"><img src="assets/divider.svg" alt="" width="880"></p>
+
 <a id="efficiency"></a>
 
 ## Token efficiency ⚡
 
 <p>
-<a href="https://github.com/JuliusBrussee/caveman"><b>caveman</b></a> &nbsp; <sub>JuliusBrussee &nbsp;·&nbsp; ★ 127.1k &nbsp;·&nbsp; Apache-2.0 &nbsp;·&nbsp; Updated Dec 2026</sub><br>
+<a href="https://github.com/JuliusBrussee/caveman"><b>caveman</b></a> &nbsp; <sub>JuliusBrussee &nbsp;·&nbsp; ★ 127.5k &nbsp;·&nbsp; Apache-2.0 &nbsp;·&nbsp; Updated Dec 2026</sub><br>
 Cuts token use with shorter answers and smaller tool output, while keeping the originals recoverable.
 </p>
+
+<p align="center"><img src="assets/divider.svg" alt="" width="880"></p>
 
 <a id="design"></a>
 
 ## Design 🎨
 
 <p>
-<a href="https://github.com/Nutlope/hallmark"><b>hallmark</b></a> &nbsp; <sub>Nutlope &nbsp;·&nbsp; ★ 70.9k &nbsp;·&nbsp; MIT &nbsp;·&nbsp; Updated Nov 2026</sub><br>
+<a href="https://github.com/Nutlope/hallmark"><b>hallmark</b></a> &nbsp; <sub>Nutlope &nbsp;·&nbsp; ★ 71.3k &nbsp;·&nbsp; MIT &nbsp;·&nbsp; Updated Nov 2026</sub><br>
 A design skill that steers agents away from generic, AI-looking pages. Comes with fifty themes.
 </p>
 
 <p>
-<a href="https://github.com/zarazhangrui/frontend-slides"><b>frontend-slides</b></a> &nbsp; <sub>zarazhangrui &nbsp;·&nbsp; ★ 34.6k &nbsp;·&nbsp; MIT &nbsp;·&nbsp; Updated Jun 2026</sub><br>
+<a href="https://github.com/zarazhangrui/frontend-slides"><b>frontend-slides</b></a> &nbsp; <sub>zarazhangrui &nbsp;·&nbsp; ★ 34.7k &nbsp;·&nbsp; MIT &nbsp;·&nbsp; Updated Jun 2026</sub><br>
 Creates web-based slide decks using a coding agent&#x27;s frontend skills.
 </p>
 
@@ -91,30 +94,36 @@ A library of HTML slide templates that coding agents can choose from and fill in
 A manifesto against AI slop, from the speakers and attendees of AIE Code Summit 2026.
 </p>
 
+<p align="center"><img src="assets/divider.svg" alt="" width="880"></p>
+
 <a id="media"></a>
 
 ## Video and media 🎬
 
 <p>
-<a href="https://github.com/heygen-com/hyperframes"><b>hyperframes</b></a> &nbsp; <sub>heygen-com &nbsp;·&nbsp; ★ 108.9k &nbsp;·&nbsp; Apache-2.0 &nbsp;·&nbsp; Updated Dec 2026</sub><br>
+<a href="https://github.com/heygen-com/hyperframes"><b>hyperframes</b></a> &nbsp; <sub>heygen-com &nbsp;·&nbsp; ★ 110.1k &nbsp;·&nbsp; Apache-2.0 &nbsp;·&nbsp; Updated Dec 2026</sub><br>
 Lets coding agents create, edit and remake videos by writing HTML and rendering it to MP4.
 </p>
+
+<p align="center"><img src="assets/divider.svg" alt="" width="880"></p>
 
 <a id="writing"></a>
 
 ## Writing 📝
 
 <p>
-<a href="https://github.com/sergebulaev/linkedin-skills"><b>linkedin-skills</b></a> &nbsp; <sub>sergebulaev &nbsp;·&nbsp; ★ 6.6k &nbsp;·&nbsp; MIT &nbsp;·&nbsp; Updated Dec 2026</sub><br>
+<a href="https://github.com/sergebulaev/linkedin-skills"><b>linkedin-skills</b></a> &nbsp; <sub>sergebulaev &nbsp;·&nbsp; ★ 6.7k &nbsp;·&nbsp; MIT &nbsp;·&nbsp; Updated Dec 2026</sub><br>
 Twelve skills for writing LinkedIn posts and comments, analyzing your feed and planning a publishing schedule.
 </p>
+
+<p align="center"><img src="assets/divider.svg" alt="" width="880"></p>
 
 <a id="learning"></a>
 
 ## Learning 🎓
 
 <p>
-<a href="https://github.com/janestreet/agent_skills/tree/master/socratic-tutor"><b>socratic-tutor</b></a> &nbsp; <sub>janestreet &nbsp;·&nbsp; ★ 19.7k &nbsp;·&nbsp; MIT &nbsp;·&nbsp; Updated Nov 2026</sub><br>
+<a href="https://github.com/janestreet/agent_skills/tree/master/socratic-tutor"><b>socratic-tutor</b></a> &nbsp; <sub>janestreet &nbsp;·&nbsp; ★ 20.5k &nbsp;·&nbsp; MIT &nbsp;·&nbsp; Updated Nov 2026</sub><br>
 Turns an LLM into a strict tutor that teaches by asking one question at a time.
 </p>
 
@@ -123,12 +132,14 @@ Turns an LLM into a strict tutor that teaches by asking one question at a time.
 Turns any codebase into an interactive, single-page course for non-technical people.
 </p>
 
+<p align="center"><img src="assets/divider.svg" alt="" width="880"></p>
+
 <a id="tools"></a>
 
 ## Agent tools and models 🤖
 
 <p>
-<a href="https://github.com/vercel-labs/agent-browser"><b>agent-browser</b></a> &nbsp; <sub>Tool &nbsp;·&nbsp; vercel-labs &nbsp;·&nbsp; ★ 56.4k &nbsp;·&nbsp; Apache-2.0 &nbsp;·&nbsp; Updated Dec 2026</sub><br>
+<a href="https://github.com/vercel-labs/agent-browser"><b>agent-browser</b></a> &nbsp; <sub>Tool &nbsp;·&nbsp; vercel-labs &nbsp;·&nbsp; ★ 56.5k &nbsp;·&nbsp; Apache-2.0 &nbsp;·&nbsp; Updated Dec 2026</sub><br>
 A command-line tool that lets AI agents control a browser.
 </p>
 
@@ -141,6 +152,8 @@ Agentic, voice and vision AI in under 50 MB, for phones and other consumer devic
 <a href="https://manina.ai/docs/model-hd"><b>Manina-4B-HD</b></a> &nbsp; <sub>Model &nbsp;·&nbsp; manina.ai</sub><br>
 An open-weights model that locates interface elements in high-resolution mobile, desktop and web screenshots.
 </p>
+
+<p align="center"><img src="assets/divider.svg" alt="" width="880"></p>
 
 <a id="standards"></a>
 
